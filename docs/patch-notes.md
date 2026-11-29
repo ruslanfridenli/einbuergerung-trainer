@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — einbuergerung-trainer — citizenship test practice
+- patch 2 — einbuergerung-trainer — citizenship test practice
