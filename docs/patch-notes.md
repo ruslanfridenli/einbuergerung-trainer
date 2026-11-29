@@ -38,3 +38,4 @@
 - patch 21 — einbuergerung-trainer — citizenship test practice
 - patch 22 — einbuergerung-trainer — citizenship test practice
 - patch 23 — einbuergerung-trainer — citizenship test practice
+- patch 24 — einbuergerung-trainer — citizenship test practice
