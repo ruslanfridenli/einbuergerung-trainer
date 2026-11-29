@@ -26,3 +26,4 @@
 - patch 9 — einbuergerung-trainer — citizenship test practice
 - patch 10 — einbuergerung-trainer — citizenship test practice
 - patch 11 — einbuergerung-trainer — citizenship test practice
+- patch 12 — einbuergerung-trainer — citizenship test practice
