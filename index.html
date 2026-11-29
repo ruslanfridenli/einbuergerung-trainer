@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>einbuergerung-trainer — übung für den einbürgerungstest</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#1d3557">
+</head>
+<body>
+<header>
+  <h1>einbuergerung-trainer <span class="dot">§</span></h1>
+  <p class="tagline" data-i="tagline">frei üben für den einbürgerungstest — 300+ originale fragen, kein konto nötig</p>
+  <nav class="lang"><button data-lang="de" class="on">de</button><button data-lang="en">en</button></nav>
+</header>
+
+<main>
+  <!-- start screen -->
+  <section id="scr-start" class="panel">
+    <h2 data-i="modi">übungsmodi</h2>
+    <div class="btncol">
+      <button class="primary big" id="m-quick">10 fragen · schnelltest</button>
+      <button class="big" id="m-round">runden · nach themen</button>
+      <button class="big" id="m-exam">33 fragen · 60 min simulierte prüfung</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="stats"> <span data-i="stats">versuche lokal speichern (nur zähler, keine antworten)</span></label>
+    <div class="stats" id="home-stats"></div>
+  </section>
+
+  <!-- topic picker -->
+  <section id="scr-topics" class="panel" hidden>
+    <h2 data-i="topics">thema wählen</h2>
+    <div class="btncol" id="topic-list"></div>
+    <div class="btncol"><button id="back1">← zurück</button></div>
+  </section>
+
+  <!-- quiz -->
+  <section id="scr-quiz" class="panel" hidden>
+    <div class="qhead">
+      <span id="q-num"></span> · <span id="q-topic"></span> · <span id="q-timer"></span>
+    </div>
+    <h2 id="q-text"></h2>
+    <div id="q-opts" class="opts"></div>
+    <div id="q-expl" class="expl" hidden></div>
+    <div class="btncol" id="q-btns">
+      <button id="q-next" class="primary" hidden data-i="next">weiter →</button>
+      <button id="q-quit">beenden</button>
+    </div>
+  </section>
+
+  <!-- results -->
+  <section id="scr-result" class="panel" hidden>
+    <h2 data-i="result">ergebnis</h2>
+    <div class="bigscore" id="r-score"></div>
+    <div id="r-detail"></div>
+    <div class="btncol">
+      <button class="primary" id="r-retry" data-i="retry">nochmal üben</button>
+      <button id="r-review" data-i="review">falsche fragen wiederholen</button>
+      <button id="r-print" data-i="print">⇩ herausforderung drucken</button>
+      <button id="r-home">← startseite</button>
+    </div>
+  </section>
+</main>
+
+<footer><p>unabhängige übungshilfe — keine offiziellen bamf-fragen, kein rechtsbeistand · <a href="legal.html" data-i="legal">impressum &amp; datenschutz</a></p></footer>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

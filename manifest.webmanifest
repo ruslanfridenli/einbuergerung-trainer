@@ -1,0 +1,11 @@
+{
+  "name": "einbuergerung-trainer",
+  "short_name": "einbuergerung",
+  "description": "free practice for the german citizenship test",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#1d3557",
+  "lang": "de",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
