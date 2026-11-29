@@ -20,3 +20,4 @@
 - patch 3 — einbuergerung-trainer — citizenship test practice
 - patch 4 — einbuergerung-trainer — citizenship test practice
 - patch 5 — einbuergerung-trainer — citizenship test practice
+- patch 6 — einbuergerung-trainer — citizenship test practice
